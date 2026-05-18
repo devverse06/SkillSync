@@ -29,7 +29,7 @@ SkillSync is a platform for sharing skills through events. Users can host events
 ## 📲 Installation  
 1. **Clone the repository**  
 ```bash
-git clone https://github.com/Doraemon012/SkillSync.git
+git clone https://github.com/devverse06/SkillSync.git
 cd SkillSync
 ```
 
